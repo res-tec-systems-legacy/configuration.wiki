@@ -1,7 +1,7 @@
 # Summary
 |||
 |:---|:---|
-| Generated on: | 8/16/2023 - 11:28:36 AM |
+| Generated on: | 8/16/2023 - 11:40:07 AM |
 | Parser: | OpenCover |
 | Assemblies: | 1 |
 | Classes: | 34 |
@@ -16,7 +16,7 @@
 | **Method coverage:** | 91% (172 of 189) |
 | Covered methods: | 172 |
 | Total methods: | 189 |
-| Tag: | 31_5878161272 |
+| Tag: | 32_5878253680 |
 
 |**Name**|**Covered**|**Uncovered**|**Coverable**|**Total**|**Line coverage**|**Covered**|**Total**|**Branch coverage**|**Covered**|**Total**|**Method coverage**|
 |:---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
